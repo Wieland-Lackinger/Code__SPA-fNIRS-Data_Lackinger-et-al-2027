@@ -30,6 +30,6 @@ The experimental protocol and open data sharing were approved by the Ethics Comm
 
 
 ## References
-[1] Hernandez, S.M. and L. Pollonini, NIRSplot: A Tool for Quality Assessment of fNIRS Scans. 2020: p. BM2C.5.
-[2] Pollonini, L., H. Bortfeld, and J.S. Oghalai, PHOEBE: a method for real time mapping of optodes-scalp coupling in functional near-infrared spectroscopy. Biomed Opt Express, 2016. 7(12): p. 5104-5119.
+[1] Hernandez, S.M. and L. Pollonini, NIRSplot: A Tool for Quality Assessment of fNIRS Scans. 2020: p. BM2C.5.<br>
+[2] Pollonini, L., H. Bortfeld, and J.S. Oghalai, PHOEBE: a method for real time mapping of optodes-scalp coupling in functional near-infrared spectroscopy. Biomed Opt Express, 2016. 7(12): p. 5104-5119.<br>
 [3] Middell, E., et al., Cedalion tutorial: a Python-based framework for comprehensive analysis of multimodal fNIRS and DOT from the lab to the everyday world. Neurophotonics, 2026. 13(Suppl 3): p. S32602.
