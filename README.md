@@ -7,7 +7,7 @@
 - `Plots_DataQualiAss_AUG.ipynb` plots recorded and calculated physiological signals and motion data for one participant. It highlights gaps in the time series and reports the percentage of missing data for each signal.
 
 ## Notes
-- **"@User"** indicates that the user should set variables or paths.
+- **@User** indicates that the user should set variables or paths.
 - Please make sure, that you have installed Cedalion (https://doc.ibs.tu-berlin.de/cedalion/doc/dev/getting_started/installation.html) as all code relies on Cedalion functions.<br>
   Cedalion version: 25.1.1.dev105+ge062d3941.d20260522
 - The notebooks also use Jupyter, Matplotlib, pandas, seaborn, and xarray.
